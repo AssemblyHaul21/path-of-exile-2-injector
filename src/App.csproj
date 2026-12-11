@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>path-of-exile-2-injector</AssemblyName>
+  </PropertyGroup>
+</Project>
+# 2a9n-3da6
+# xfdy33

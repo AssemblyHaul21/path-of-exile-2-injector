@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "strict": true,
+    "outDir": "build"
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "rev": "e5qt-3a6c"
+}
+# 7dx5je
