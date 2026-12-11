@@ -1,0 +1,12 @@
+{
+  "autoload": {
+    "psr-4": {
+      "PathOfExile2Injector": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "zbg6-b88b"
+}
+# 34ks5a
