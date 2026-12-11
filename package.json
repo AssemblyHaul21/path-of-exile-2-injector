@@ -1,0 +1,9 @@
+{
+  "name": "path-of-exile-2-injector",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "n37y-cc4a"
+}
+# 2h6us3
